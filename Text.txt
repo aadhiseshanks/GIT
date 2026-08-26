@@ -1,0 +1,3 @@
+A distributed version control system.
+Git is free, open-source software that tracks changes to files over time. It runs entirely on your own computer — no internet connection 
+required.
